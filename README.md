@@ -18,7 +18,7 @@ Trang web tĩnh, một file duy nhất (`index.html`), dùng làm bảng kiểm 
 ## Cấu trúc thư mục bàn giao
 
 ```
-index.html      # Trang chính (đổi tên từ 2_vcs_checklist_10_buoc_mo_quan_fnb.html)
+index.html      # Trang chính (đổi tên từ 2_vcs_checklist_10_buoc_mo_quan_fnb_VCS_LOCKED_NO_SOURCE.html)
 README.md       # Tài liệu này
 .gitignore      # Loại trừ file hệ thống/tạm không cần đưa lên Git
 ```
